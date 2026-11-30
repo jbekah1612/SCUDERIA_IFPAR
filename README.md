@@ -193,16 +193,20 @@ Relação dos principais componentes utilizados na construção do veículo.
 ---
 
 
-## 8. Comunicação com a organização
+## 📡 8. Comunicação com a organização
 
-### Comandos
+A comunicação entre o sistema de controle da organização e o veículo será realizada por meio de protocolos específicos.
 
-- Protocolo: UDP unicast
-- Porta: 5000
-- Formato: JSON em UTF-8
-- Frequência nominal: 60 Hz
+### Recebimento de comandos
 
-Formato esperado:
+| Parâmetro | Configuração |
+|:---|:---|
+| Protocolo | UDP Unicast |
+| Porta | `5000` |
+| Formato | JSON em UTF-8 |
+| Frequência nominal | 60 Hz |
+
+**Exemplo de mensagem recebida:**
 
 ```json
 {
@@ -213,13 +217,15 @@ Formato esperado:
 }
 ```
 
-### Telemetria
+### Envio de telemetria
 
-- Protocolo: MQTT 3.1.1 sobre TCP
-- Porta: 1883
-- Tópico previsto: `carrinhos/<equipe>/telemetria`
+| Parâmetro | Configuração |
+|:---|:---|
+| Protocolo | MQTT 3.1.1 sobre TCP |
+| Porta | `1883` |
+| Tópico previsto | `carrinhos/<equipe>/telemetria` |
 
-Os campos definitivos de telemetria serão definidos pela equipe em conjunto com os professores.
+Os dados definitivos da telemetria serão estabelecidos em conjunto com os professores e a organização da competição.
 
 ---
 
