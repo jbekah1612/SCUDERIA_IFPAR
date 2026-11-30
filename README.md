@@ -173,8 +173,8 @@ SCUDERIA-IFPAR/
 | Projeto mecânico | [`docs/mecanica`](docs/mecanica) |
 | Diagrama elétrico | [`docs/eletronica`](docs/eletronica) |
 | Documentação do software | [`docs/software`](docs/software) |
-| Lista de materiais | A definir |
-| Registros de testes | [`docs/testes`](docs/testes). |
+| Lista de materiais | [`docs/materiais`](docs/materiais) |
+| Registros de testes | [`docs/testes`](docs/testes) |
 
 ---
 
