@@ -36,26 +36,34 @@ Cada integrante possui uma área principal de atuação, contribuindo para o des
 ---
 
 
-## 1. Objetivo do projeto
+## 🎯 1. Objetivo
 
-Desenvolver um veículo terrestre em pequena escala para participação na Competição de Carrinhos do Projeto Integrador. O veículo deverá percorrer a pista definida pela organização, respeitando os requisitos do regulamento e utilizando a interface de controle disponibilizada.
+Desenvolver um veículo terrestre em pequena escala, capaz de percorrer a pista estabelecida pela organização da competição, atendendo aos requisitos técnicos do regulamento.
+
+O veículo deverá integrar os sistemas mecânicos, eletrônicos e computacionais, utilizando a interface de controle disponibilizada pela organização para receber comandos e executar os movimentos desejados.
 
 ---
 
-## 2. Conceito da solução
+## 💡 2. Conceito da solução
 
-Descrever, de forma objetiva, a solução escolhida pela equipe.
+A equipe está desenvolvendo uma plataforma robótica móvel com tração diferencial, utilizando dois motores de corrente contínua para realizar a movimentação do veículo.
 
-Exemplo:
+A proposta é integrar os componentes de controle, alimentação e acionamento em uma arquitetura compacta, permitindo o controle dos movimentos por meio da comunicação com o sistema da organização.
 
-- arquitetura de tração: diferencial com dois motores;
-- direção: ____________________;
-- controlador principal: ____________________;
-- driver de motores: ____________________;
-- câmera embarcada: ____________________;
-- estratégia de alimentação: ____________________;
-- sensores adicionais, se houver: ____________________;
-- recursos de automação, se houver: ____________________.
+### Configuração do veículo
+
+| Subsistema | Solução adotada |
+|:---|:---|
+| Tração | Diferencial com dois motores DC |
+| Direção | Controle diferencial dos motores |
+| Controlador principal | ESP32 |
+| Driver de motores | L298N |
+| Câmera embarcada | A definir |
+| Alimentação | A definir conforme integração final |
+| Sensores adicionais | A definir |
+| Automação | Em desenvolvimento |
+
+*As configurações poderão ser atualizadas conforme os testes e as necessidades do projeto.*
 
 ---
 
