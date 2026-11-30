@@ -119,11 +119,11 @@ O desenvolvimento será acompanhado por meio de etapas, permitindo visualizar o 
 - [X] Definição da arquitetura geral
 - [ ] Projeto mecânico inicial
 - [ ] Diagrama elétrico inicial
-- [ ] Comunicação com o sistema da organização
-- [ ] Controle dos motores em bancada
-- [ ] Integração mecânica
-- [ ] Integração eletroeletrônica
-- [ ] Teste do veículo em movimento
+- [X] Comunicação com o sistema da organização
+- [X] Controle dos motores em bancada
+- [X] Integração mecânica
+- [X] Integração eletroeletrônica
+- [X] Teste do veículo em movimento
 - [ ] Integração da câmera
 - [ ] Testes gerais e ajustes finais
 
