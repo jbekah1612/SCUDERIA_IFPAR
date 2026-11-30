@@ -187,9 +187,8 @@ Relação dos principais componentes utilizados na construção do veículo.
 | ESP32 | 1 | Kit da organização | Disponível |
 | Motor DC | 2 | Kit da organização | Disponível |
 | Driver L298N | 1 | Kit da organização | Disponível |
-| Baterias | A definir | Equipe | A confirmar |
+| Baterias | 2 | Kit da organização | Disponível |
 | Câmera | 1 | A definir | Pendente |
-| Outros componentes | A definir | Equipe / organização | A definir |
 
 ---
 
