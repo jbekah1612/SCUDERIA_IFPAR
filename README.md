@@ -111,11 +111,11 @@ O veículo será organizado em subsistemas integrados, responsáveis pela comuni
 - **Alimentação:** responsável pelo fornecimento e distribuição de energia para os componentes.
 
 ---
-## 4. Estado atual do desenvolvimento
+## 📊 4. Estado de desenvolvimento
 
-Atualizar esta seção ao longo do projeto.
+O desenvolvimento será acompanhado por meio de etapas, permitindo visualizar o andamento das atividades e identificar as pendências.
 
-### Concluído
+### Checklist de desenvolvimento
 
 - [ ] Definição da arquitetura geral
 - [ ] Projeto mecânico inicial
@@ -126,7 +126,8 @@ Atualizar esta seção ao longo do projeto.
 - [ ] Integração eletroeletrônica
 - [ ] Teste do veículo em movimento
 - [ ] Integração da câmera
-- [ ] Outros: ____________________
+- [ ] Testes gerais e ajustes finais
+
 
 ### Em desenvolvimento
 
