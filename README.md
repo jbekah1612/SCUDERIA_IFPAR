@@ -229,16 +229,26 @@ Os dados definitivos da telemetria serão estabelecidos em conjunto com os profe
 
 ---
 
-## 9. Testes realizados
+## 🧪 9. Testes e validação
 
-Registrar os testes relevantes do projeto. Para registros mais detalhados, utilizar [`docs/testes`](docs/testes).
+Os testes serão realizados durante todo o desenvolvimento, verificando o funcionamento individual dos componentes e a integração dos sistemas.
 
-| Data | Teste | Resultado | Próxima ação |
-|---|---|---|---|
-| __/__/2026 | ____________________ | ____________________ | ____________________ |
+| Data | Teste realizado | Resultado | Próxima etapa |
+|:---:|:---|:---|:---|
+| __/__/2026 | A definir | A definir | A definir |
+
+Os registros detalhados deverão ser armazenados em `docs/testes/`.
 
 ---
 
-## 10. Observações
+## 📝 10. Observações
 
-Registrar aqui informações importantes que não se encaixem nas demais seções.
+Espaço destinado ao registro de decisões técnicas, alterações na arquitetura, dificuldades encontradas e outras informações relevantes para o desenvolvimento.
+
+---
+
+<p align="center">
+  <strong>SCUDERIA IFPAR</strong><br>
+  IFRN — Campus Parnamirim<br>
+  <em>Projeto Integrador • MECA3M</em>
+</p>
