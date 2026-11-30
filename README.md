@@ -58,7 +58,6 @@ A proposta é integrar os componentes de controle, alimentação e acionamento e
 | Driver de motores | L298N |
 | Câmera embarcada | A definir |
 | Alimentação | A definir conforme integração final |
-| Sensores adicionais | A definir |
 | Automação | Em desenvolvimento |
 
 
