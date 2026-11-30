@@ -237,7 +237,7 @@ Os testes serão realizados durante todo o desenvolvimento, verificando o funcio
 |:---:|:---|:---|:---|
 | __/__/2026 | A definir | A definir | A definir |
 
-Os registros detalhados deverão ser armazenados em `docs/testes/`.
+Os registros detalhados deverão ser armazenados em [`docs/testes`](docs/testes).
 
 ---
 
