@@ -169,7 +169,7 @@ SCUDERIA-IFPAR/
 
 | Documento | Arquivo / Localização |
 |:---|:---|
-| Arquitetura geral | `docs/arquitetura/` |
+| Arquitetura geral | [`docs/arquitetura`](docs/arquitetura). |
 | Projeto mecânico | `docs/mecanica/` |
 | Diagrama elétrico | `docs/eletronica/` |
 | Documentação do software | `docs/software/` |
