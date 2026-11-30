@@ -116,7 +116,7 @@ O desenvolvimento será acompanhado por meio de etapas, permitindo visualizar o 
 
 ### Checklist de desenvolvimento
 
-- [ ] Definição da arquitetura geral
+- [X] Definição da arquitetura geral
 - [ ] Projeto mecânico inicial
 - [ ] Diagrama elétrico inicial
 - [ ] Comunicação com o sistema da organização
