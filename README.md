@@ -139,35 +139,42 @@ Descrever os principais pontos ainda não resolvidos.
 
 ---
 
-## 5. Planejamento
+## 📅 5. Planejamento e progresso
 
-O planejamento semanal e o registro semanal de atividades da equipe está disponível em:
+O acompanhamento das atividades será realizado semanalmente, registrando as tarefas planejadas, executadas e pendentes.
 
 [`PROGRESSO.md`](PROGRESSO)
 
 ---
 
-## 6. Documentação técnica
+## 📁 6. Organização da documentação
 
-Organizar a documentação técnica, preferencialmente, nas seguintes pastas:
+A documentação técnica do projeto será organizada para facilitar a consulta, atualização e manutenção das informações.
 
 ```text
-docs/
-├── arquitetura/
-├── mecanica/
-├── eletronica/
-├── software/
-└── testes/
+SCUDERIA-IFPAR/
+│
+├── README.md
+├── PROGRESSO.md
+│
+└── docs/
+    ├── arquitetura/
+    ├── mecanica/
+    ├── eletronica/
+    ├── software/
+    └── testes/
 ```
 
-### Documentos disponíveis
+### Documentos técnicos
 
-- Arquitetura geral: ____________________
-- Projeto mecânico: ____________________
-- Diagrama elétrico: ____________________
-- Documentação do software: ____________________
-- Lista de materiais: ____________________
-- Registros de testes: ____________________
+| Documento | Arquivo / Localização |
+|:---|:---|
+| Arquitetura geral | `docs/arquitetura/` |
+| Projeto mecânico | `docs/mecanica/` |
+| Diagrama elétrico | `docs/eletronica/` |
+| Documentação do software | `docs/software/` |
+| Lista de materiais | A definir |
+| Registros de testes | `docs/testes/` |
 
 ---
 
