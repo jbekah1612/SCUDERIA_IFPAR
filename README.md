@@ -31,8 +31,6 @@ Cada integrante possui uma área principal de atuação, contribuindo para o des
 | **João Pedro** | Eletrônica e integração elétrica | Alimentação, drivers, motores, sensores e conexões elétricas. |
 | **Jacklliny** | Software e controle | Comunicação, programação, controle, sensores e automação. |
 
-> As responsabilidades representam as áreas principais de cada integrante. O desenvolvimento é colaborativo e pode envolver a participação de toda a equipe em diferentes atividades.
-
 ---
 
 
@@ -63,42 +61,56 @@ A proposta é integrar os componentes de controle, alimentação e acionamento e
 | Sensores adicionais | A definir |
 | Automação | Em desenvolvimento |
 
-*As configurações poderão ser atualizadas conforme os testes e as necessidades do projeto.*
 
 ---
 
-## 3. Arquitetura geral
+## ⚙️ 3. Arquitetura do sistema
+
+O veículo será organizado em subsistemas integrados, responsáveis pela comunicação, processamento dos comandos, acionamento dos motores e transmissão de informações.
 
 [`docs/arquitetura`](docs/arquitetura)
 
-Exemplo de organização:
+### Fluxo geral de funcionamento
 
 ```text
-Volante da organização
-        |
-        | UDP
-        v
-      ESP32
-        |
-        +--> controle dos motores
-        +--> sensores
-        +--> atuadores
-        |
-        +--> MQTT --> telemetria
+             SISTEMA DA ORGANIZAÇÃO
+                       |
+                       | UDP
+                       v
+                    ESP32
+                       |
+          +------------+------------+
+          |            |            |
+          v            v            v
+      Motores       Sensores     Atuadores
+          |
+          v
+    MOVIMENTAÇÃO
+      DO VEÍCULO
 
-Celular embarcado --> transmissão de vídeo
+    Câmera embarcada
+          |
+          v
+    Transmissão de vídeo
+
+    ESP32
+      |
+      v
+    MQTT
+      |
+      v
+    TELEMETRIA
 ```
 
 ### Subsistemas
 
-- **Mecânica:** descrever resumidamente.
-- **Eletrônica:** descrever resumidamente.
-- **Software:** descrever resumidamente.
-- **Comunicação:** descrever resumidamente.
-- **Alimentação:** descrever resumidamente.
+- **Mecânica:** responsável pela estrutura física, montagem, sustentação e movimentação do veículo.
+- **Eletrônica:** responsável pelas conexões, circuitos, acionamento dos motores e integração dos componentes.
+- **Software:** responsável pelo processamento dos comandos e controle das funções do veículo.
+- **Comunicação:** responsável pela troca de informações entre o veículo e o sistema da organização.
+- **Alimentação:** responsável pelo fornecimento e distribuição de energia para os componentes.
 
 ---
-
 ## 4. Estado atual do desenvolvimento
 
 Atualizar esta seção ao longo do projeto.
