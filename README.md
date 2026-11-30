@@ -171,23 +171,28 @@ SCUDERIA-IFPAR/
 |:---|:---|
 | Arquitetura geral | `docs/arquitetura/` |
 | Projeto mecânico | `docs/mecanica/` |
-| Diagrama elétrico | docs/eletronica |
+| Diagrama elétrico | `docs/eletronica/` |
 | Documentação do software | `docs/software/` |
 | Lista de materiais | A definir |
 | Registros de testes | `docs/testes/` |
 
 ---
 
-## 7. Materiais e componentes
+## 🔩 7. Materiais e componentes
 
-| Item | Quantidade | Origem | Situação |
-|---|---:|---|---|
+Relação dos principais componentes utilizados na construção do veículo.
+
+| Componente | Quantidade | Origem | Situação |
+|:---|:---:|:---|:---|
 | ESP32 | 1 | Kit da organização | Disponível |
 | Motor DC | 2 | Kit da organização | Disponível |
-| Driver de motor | 1 | Kit da organização | Disponível |
-| ____________________ | ___ | Equipe / organização | ____________________ |
+| Driver L298N | 1 | Kit da organização | Disponível |
+| Baterias | A definir | Equipe | A confirmar |
+| Câmera | 1 | A definir | Pendente |
+| Outros componentes | A definir | Equipe / organização | A definir |
 
 ---
+
 
 ## 8. Comunicação com a organização
 
