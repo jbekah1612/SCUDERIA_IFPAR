@@ -1,24 +1,40 @@
-# Projeto Integrador — Competição de Carrinhos
+# 🏎️ SCUDERIA IFPAR
+### Projeto Integrador — Competição de Carrinhos
 
-## SCUDERIA IFPAR
-
-**Nome da equipe:** Equipe SCUDERIA IFPAR 
-**Turma:** MECA3M 
-**Professor técnico:** Jefferson Doolan
-
-### Integrantes e áreas de atuação
-
-| Integrante | Área principal | Responsabilidades |
-|---|---|---|
-| Allane Beatriz | Piloto e calibração | Testes de dirigibilidade, calibração e operação |
-| José Heitor | Mecânica | Chassi, direção, transmissão e montagem |
-| Ian Ariel | Projeto e documentação | Arquitetura, desenhos, organização da documentação |
-| João Pedro | Eletrônica e integração elétrica | Alimentação, drivers, motores, sensores e conexões |
-| Jacklliny | Software e controle | Comunicação, controle, sensores e automação |
-
-> As áreas acima indicam a responsabilidade principal de cada integrante, mas o trabalho pode ser compartilhado entre a equipe.
+<p align="center">
+  <strong>IFRN — Campus Parnamirim</strong><br>
+  <strong>Turma: MECA3M</strong><br>
+  Professor técnico: Jefferson Doolan
+</p>
 
 ---
+
+## 📌 Sobre o projeto
+
+A **SCUDERIA IFPAR** é uma equipe formada por estudantes do curso técnico em Mecatrônica do IFRN — Campus Parnamirim, com o objetivo de desenvolver um veículo terrestre em pequena escala para participar da Competição de Carrinhos do Projeto Integrador.
+
+O projeto envolve a aplicação prática de conhecimentos de mecânica, eletrônica, programação e sistemas de comunicação, reunindo diferentes áreas da mecatrônica em um único sistema.
+
+O desenvolvimento é realizado de forma colaborativa, com responsabilidades distribuídas entre os integrantes e integração contínua dos subsistemas do veículo.
+
+---
+
+## 👥 Equipe
+
+Cada integrante possui uma área principal de atuação, contribuindo para o desenvolvimento e funcionamento do veículo.
+
+| Integrante | Área de atuação | Responsabilidades |
+|:---|:---|:---|
+| **Allane Beatriz** | Piloto e calibração | Testes de dirigibilidade, calibração e operação do veículo. |
+| **José Heitor** | Mecânica | Desenvolvimento do chassi, direção, transmissão e montagem. |
+| **Ian Ariel** | Projeto e documentação | Arquitetura, desenhos técnicos e organização documental. |
+| **João Pedro** | Eletrônica e integração elétrica | Alimentação, drivers, motores, sensores e conexões elétricas. |
+| **Jacklliny** | Software e controle | Comunicação, programação, controle, sensores e automação. |
+
+> As responsabilidades representam as áreas principais de cada integrante. O desenvolvimento é colaborativo e pode envolver a participação de toda a equipe em diferentes atividades.
+
+---
+
 
 ## 1. Objetivo do projeto
 
