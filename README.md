@@ -50,7 +50,7 @@ A proposta é integrar os componentes de controle, alimentação e acionamento e
 
 ### Configuração do veículo
 
-| Subsistema | Solução adotada |
+| Subsistema | Solução |
 |:---|:---|
 | Tração | Diferencial com dois motores DC |
 | Direção | Controle diferencial dos motores |
