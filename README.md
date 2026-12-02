@@ -25,7 +25,7 @@ Cada integrante possui uma área principal de atuação, contribuindo para o des
 
 | Integrante | Área de atuação | Responsabilidades |
 |:---|:---|:---|
-| **Allane Beatriz** | Piloto e calibração | Testes de dirigibilidade, calibração e operação do veículo. |
+| **Allane Beatriz** | Piloto | Testes de dirigibilidade, calibração e operação do veículo. |
 | **José Heitor** | Mecânica | Desenvolvimento do chassi, direção, transmissão e montagem. |
 | **Ian Ariel** | Projeto e documentação | Arquitetura, desenhos técnicos e organização documental. |
 | **João Pedro** | Eletrônica e integração elétrica | Alimentação, drivers, motores, sensores e conexões elétricas. |
