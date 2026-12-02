@@ -234,7 +234,18 @@ Os testes serão realizados durante todo o desenvolvimento, verificando o funcio
 
 | Data | Teste realizado | Resultado | Próxima etapa |
 |:---:|:---|:---|:---|
-| __/__/2026 | A definir | A definir | A definir |
+| 22/09/2026 | Teste dos componentes eletrônicos e dos motores | Positivo | Montagem do circuito |
+| 23/09/2026 | Montagem do carrinho e do circuito | Positivo | Testes com o código |
+| 25/09/2026 | Realização dos primeiros testes com o codigos| Positivo | Integração da alimentação |
+| 01/10/2026 | Soldagem das baterias e integração da alimentação no circuito | Positivo | Testes de funcionamento |
+| 05/10/2026 | Revisão geral e testes com alguns códigos | Positivo | Testes via Wi-Fi |
+| 07/10/2026 | Testes com o código de controle remoto via Wi-Fi | Positivo | Novos testes com alteração no código |
+| 16/10/2026 | Realização de novos testes com alterações no código | Positivo | Montagem do circuito |
+
+
+
+
+
 
 Os registros detalhados deverão ser armazenados em [`docs/testes`](docs/testes).
 
