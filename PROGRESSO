@@ -129,13 +129,12 @@ Apresentação da arquitetura geral, circuito eletrônico, código e comandos pr
 
 ## Planejado
 
-- Preparar a demonstração mínima para a Avaliação de Progresso 1.
-- Revisar a documentação do repositório.
-- Comparar o cronograma planejado com o desenvolvimento realizado.
+- Pensar em melhorias relativas à arquitetura mecânica, motores e demais elementos eletrônicos, integração de PCB e preparação do código final.
 
 ## Concluído
 
-- Tentativa do teste com o novo código (melhores parâmetros de dirigibilidade)
+- Uma nova estrutura mecânica foi cedida por um dos componentes do grupo.
+- O código foi atualizado para receber comandos do volante.
 
 ## Não concluído
 
@@ -153,37 +152,54 @@ Apresentação da arquitetura geral, circuito eletrônico, código e comandos pr
 
 Apresentação da arquitetura geral.
 
-## Situação geral na AP1
+## Próximas ações 
 
-### Entregas concluídas
-
-- ____________________
-
-### Entregas parcialmente concluídas
-
-- ____________________
-
-### Entregas não concluídas
-
-- ____________________
-
-### Principais alterações em relação ao planejamento original
-
-- ____________________
-
-### Justificativas
-
-- ____________________
+- Transferir o sistema eletrônico para a nova estrutura
+- Testar o código com o volante 
 
 ---
 
-```
-
-# Semana 6 — 21/10/2026 a 23/10/2026
+# Semana 6 — 28/10/2026 a 10/11/2026
 
 ## Planejado
 
-- ...
+- Como planejamento atualizado e outros componentes adquiridos, realizar montagem  e testes.
+- Avaliação 1 da etapa 2
+
+## Justificativas 
+
+- Não foi possível realizar os testes com o volante ou alterar qualquer sistema, pois o carrinho ficou inacessível (preso em um compartilhamento trancado).
+- A Avaliação não foi marcada.
+
+
+# Semana 7 — 11/11/2026 a 17/11/2026
+
+## Planejado
+
+- Período de testes, atualização de registros e resolução de possíveis falhas.
+
+## Concluído
+
+- Teste com o volante 
+
+## Testes realizados
+
+| Teste | Resultado |
+|---|---|
+| Averiguar se os comandos enviados pelo volante são executados | O carrinho respondeu bem aos comandos, executando ações simples e curvas|
+
+## Próximas ações
+
+- Com o código validado, tranferir os sistemas para o novo chassi
+- Integrar câmera (celular)
+
+---
+
+# Semana 8 — xx/xx/2026 a xx/xx/2026
+
+## Planejado
+
+- 
 
 ## Concluído
 
