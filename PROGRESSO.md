@@ -25,7 +25,6 @@ Os registros são mantidos em ordem cronológica, permitindo acompanhar a evolu�
 ## Semana 1 — 16/09/2026 a 22/09/2026
 
 ### 📋 Planejado
-- Início do planejamento.
 - Organização inicial do repositório.
 - Pesquisa inicial.
 
