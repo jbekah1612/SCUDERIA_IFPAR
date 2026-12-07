@@ -1,333 +1,266 @@
-# Registro de progresso projeto integrador - equipe NEXUS
-**Equipe:** NEXUS
-**Turma:** Meca3M
-**Professor tecnico:** Breno Meira Moura de Amorim
-# semana 1 - 14/09/2026 a 18/09/2026
-## Planejado
-- criação do repositório do projeto
-- criação da planilha
-- testes de motor
-- escolha do modelo do carro
-- reunião para esclarecimento das regras
--
-## Concluído
-- repositório criado
-- reunião feita
-- planilha criada 
--
--
-## Ainda em produção
-- escolha do modelo
-- testes de motor
--
-## Problemas enfrentados 
--
-## decisões da semana
-- Compra do Chassi
--
-## Testes
-| Teste | Resultado |
-|---|---|
-| ________ | ________________ |
-| ________ | ________________ |
+## Registro de Progresso — Projeto Integrador
 
-## ações futuras
-- Testes com motor
-- inicialização do design do carro 
--
+**Equipe:** Equipe SCUDERIA IFPAR 
+**Turma:** MECA3M 
+**Professor técnico:** Jefferson Doolan
+
+Este arquivo deve registrar, de forma objetiva, o andamento semanal do projeto. A equipe não deve apagar registros anteriores. Caso o planejamento mude, a alteração deve ser descrita e justificada.
 
 ---
 
-# semana 2 - 21/09/2026 a 25/09/2026
-## Planejado
-- teste do motor
-- escolha do chassi
-- teste do servo motor
-- 
-## Concluído
-- chassi escolhido
-- motor funcionando plenamente
-- servo testado
--
--
-## Ainda em produção
-- projeto do carro
-- 
--
-## Problemas enfrentados 
-- tivemos problemas para energizar o motor inicialmente 
-## decisões da semana
-- chassir
-- uso de um servo motor ou não para as rodas dianteiras
-- 
-## Testes
-| Teste | Resultado |
-|---|---|
-| funcionamento do motor | o multímetro não estava aferindo tenção nos terminais do motor |
-| funcionamento do motor | o motor está funcionando plenamente |
+# Semana 1 — 16/09/2026 a 22/09/2026
 
-## ações futuras
-- começo do código oficial
-- começo do esquema elétrico
-- começo do projeto do carro
--
+## Planejado
+
+- Início do planejamento
+- Organização inicial do repositório
+- Pesquisa inicial
+
+## Concluído
+
+- Início do planejamento
+- Organização inicial do repositório
+- Pesquisa inicial
+
 ---
 
-# semana 3 - 28/09/2026 a 02/10/2026
-## Planejado
-- teste do motor
-- inicio desenho técnico do carro
-- inicio do esquema elétrico
-- começar o código 
-- compra do chassi
-- estudo teste da comunicação MQTT
-## Concluído
-- chassi comprado
-- motor funcionando
-- inicio da movimentação do carro
-- estudo e teste da comunicação MQTT
--
-## Ainda em produção
-- desenho técnico do carro
-- esquema elétrico
-- código da etapa 1 
--
-## Problemas enfrentados 
-- 
-## decisões da semana
-- 
-- 
-## Testes
-| Teste | Resultado |
-|---|---|
-| teste comunicação mqtt | o broker não estava iniciando |
-| teste comunicação mqtt | broker ligando e o tópico está recebendo as publicações |
-
-## ações futuras
-- termina do código oficial
-- terminar do esquema eletrico
-- terminar o desenho do carro
-- fazer o carro andar com o novo chassi
-  
----
-
-# semana 4 - 05/10/2026 a 09/10/2026
-## Planejado
-- teste do motor
-- Esquema elétrico 
-- Desenho do carro 
-- Continuar o código final
-- Chegada do chassi
-- fazer o carro andar com o novo chassi
-- 
-## Concluído
-- Chassi chegou
-- motor funcionando
-- esquema elétrico
-- 
-## Ainda em produção
-- código etapa 1
-- movimentação do carro
-- 
-## Problemas enfrentados 
-- ESP32 esquentando muito, apenas conectado ao cabo USB.
-- Chassi pequeno.
-- 
-## decisões da semana
-- Continuamos a utilizar o kit fornecido, justamente pelo tamanho do chassi que compramos. 
-- 
-## Testes
-| Teste | Resultado |
-|---|---|
-| teste com motores | funcionando normalmente |
-|testar as ligações  | tensão chegando em todos os pontos |
-
-
-## ações futuras
-- termina do código oficial
-- Concluir a movimentação do carro.
-- 
-  
----
-
-# Semana 5 — 14/10/2026 a 16/10/2026
+# Semana 2 — 23/09/2026 a 29/09/2026
 
 ## Planejado
-- refazer o esquema elétrico no chassi do kit
-- fazer o carro andar
-- 
+
+- Testar componentes e executar a montagens simples (elétrica e eletrônica)
+- Testar os primeiros códigos
+- Definir a arquitetura geral
+
 ## Concluído
 
-- Trocamos o Esp32 queimado por um Esp32 super mini
-- trocamos novamente o esp32 (o mini por um novo esp32 maior)
-- novo esquema elétrico feito
-
-## Não concluído
-
-## Problemas ou impedimentos
-
-- Nosso Esp32 queimou então tivemos que fazer a troca por um novo
-- tivemos dificuldade em integrar o novo esp no sistema elétrico
-- dificuldade em fazer o Esp funcionar com um regulador de tensão
+- Montagem do kit e teste dos componentes
+- Teste de outros motores
+- Elaboração do primeiro código no simulador (Tinkercad)
+- Teste do código
 
 ## Decisões técnicas da semana
 
--usar um regulador de tensão para controlar a tensão que a bateria fornecida
-- conseguimos um novo esp32 que não precisou de regulador de tensão
+- Trabalhar na utilização de um celular como controle do carrinho
+
+## Testes realizados
+
+| Teste | Resultado |
+|---|---|
+|Código para avançar, parar e dar ré|Resultado satisfatório e dentro do esperado|
+
+## Próximas ações
+
+- Cogitando a implementação de outros motores
+
+---
+
+# Semana 3 — 30/09/2026 a 06/10/2026
+
+## Planejado
+
+- Avançar nos testes da semana anterior
+- Identificar e solucionar possíveis falhas
+- Atualizar a documentação
+
+## Concluído
+
+- Soldagem das baterias e incrementação da alimentação no circuito 
+- Atualização do código: comunicação via MQTT
+
+## Testes realizados
+
+| Teste | Resultado |
+|---|---|
+| Alimentação do circuito com baterias | Satisfatório. Os motores respondem bem à alimentação|
+
+## Próximas ações
+
+- Testar a comunicação MQTT
+
+---
+
+# Semana 4 — 07/10/2026 a 20/10/2026
+
+## Planejado
+
+- Finalização de detalhes importantes em relação ao controle do carrinho (circuito elétrico, envio do json, código funcional e documentação)
+
+## Concluído
+
+- Teste com código de controle remoto (celular) via MQTT.
+
+## Decisões técnicas da semana
+
+- Ajustar parâmetros de dirigibilidade (especialmente as curvas)
+- Alterar modo de comunicação entre a interface do controle e o esp32, para garantir maior confiança do condutor
+
+## Testes realizados
+
+| Teste | Resultado |
+|---|---|
+| Primeira comunicação MQTT | O carrinho respondeu bem aos comandos contidos no código do microcontrolador. Identificamos que a tensão da bateria estava chegando no USB devido a uma falta de proteção no esp32.|
+
+## Próximas ações
+
+- Melhorar dirigibilidade 
+
+---
 
 ## Demonstração preparada para a AP1
 
+Apresentação da arquitetura geral, circuito eletrônico, código e comandos práticos.
 
 ## Situação geral na AP1
 
-### Entregas concluídas
+### Entregas parcialmente concluídas 
 
-- esquema elétrico
-- ligações no chassi
-- carrinho em movimento com controle digital
-- repositório do github
+• Demonstração (mecânica, eletrônica)
 
-### Entregas parcialmente concluídas
+### Justificativas 
 
-- desenho técnico do carro
+• Alguns alunos tiveram dificuldades em relação ao uso do GitHub e, devido a uma falha de comunicação, não atualizaram a documentação.
 
-### Entregas não concluídas
+---
 
-- chassi oficial 
+'''
 
-### Principais alterações em relação ao planejamento original
+# Semana 5 — 21/10/2026 a 27/10/2026
 
-- houve complicações com o modelo oficial do chassi e acabamos utilizando o fornecido pelo kit
-- demoramos mais que o esperado para fazer o carrinho andar com controle
-- desenho técnico não foi concluído
-
-### Justificativas
-- Em relação ao chassi, compramos pela internet mas as medidas estavam erradas quando ele chegou
-- o carrinho demorou para andar por complicações com o nosso esp32 que tivemos que trocar duas vezes
-- o desenho não foi concluído porque foi priorizado outras coisas
-
-
-# semana 6 - 19/10/2026 a 23/10/2026
 ## Planejado
-- avaliação da primeira etapa com o orientador
+
+- Pensar em melhorias relativas à arquitetura mecânica, motores e demais elementos eletrônicos, integração de PCB e preparação do código final.
 
 ## Concluído
-- avaliação da primeira etapa
--
-## Ainda em produção
-- desenho tecnico
-- esperando a compra do novo chassir
 
-## Problemas enfrentados 
+- Uma nova estrutura mecânica foi cedida por um dos componentes do grupo.
+- O código foi atualizado para receber comandos do volante.
 
-## decisões da semana
-- usar o chassi do kit na avaliação porque que não conseguimos trocar para o chassi novo
+## Não concluído
 
-## Testes
+- O teste do código não conseguiu ser efetivamente realizado.
+
+## Problemas ou impedimentos
+
+- Identificamos que o regulador do microcontrolador foi queimado no último teste (resultado do aumento de tensão provocado pela bateria ligada). Logo, foi impossível introduzir um novo código no esp32
+
+## Decisões técnicas da semana
+
+- A data da avaliação foi alterada para o dia 20/10.
+
+## Demonstração preparada para a AP1
+
+Apresentação da arquitetura geral.
+
+## Próximas ações 
+
+- Transferir o sistema eletrônico para a nova estrutura
+- Testar o código com o volante 
+
+---
+
+# Semana 6 — 28/10/2026 a 10/11/2026
+
+## Planejado
+
+- Como planejamento atualizado e outros componentes adquiridos, realizar montagem  e testes.
+- Avaliação 1 da etapa 2
+
+## Justificativas 
+
+- Não foi possível realizar os testes com o volante ou alterar qualquer sistema, pois o carrinho ficou inacessível (preso em um compartilhamento trancado).
+- A Avaliação não foi marcada.
+
+---
+
+# Semana 7 — 11/11/2026 a 17/11/2026
+
+## Planejado
+
+- Período de testes, atualização de registros e resolução de possíveis falhas.
+
+## Concluído
+
+- Teste com o volante 
+
+## Testes realizados
+
 | Teste | Resultado |
-|mostrar na avaliação o carro em andamento|concluído|
+|---|---|
+| Averiguar se os comandos enviados pelo volante são executados | O carrinho respondeu bem aos comandos, executando ações simples e curvas|
 
+## Próximas ações
 
-## ações futuras
-- 
+- Com o código validado, tranferir os sistemas para o novo chassi
+- Integrar câmera (celular)
 
-# semana 7 - 26/10/2026 a 30/10/2026
+---
+
+# Semana 8 — xx/xx/2026 a xx/xx/2026
+
 ## Planejado
 
-## Concluído
--
-## Ainda em produção
 - 
-## Problemas enfrentados 
 
-## decisões da semana
+## Concluído
 
+- ...
 
-## Testes
+## Não concluído
+
+- ...
+
+## Problemas ou impedimentos
+
+- ...
+
+## Decisões técnicas da semana
+
+- ...
+
+## Testes realizados
+
 | Teste | Resultado |
-|mostrar na avaliação o carro em andamento|concluído|
+|---|---|
+| ... | ... |
 
+## Próximas ações
 
-## ações futuras
-- 
+- ...
 
-# semana 8 - 02/11/2026 a 06/11/2026
+---
+
+# Semana 9 — xx/xx/2026 a xx/xx/2026
 
 ## Planejado
-- chegada da compra online  do carro
-- adaptação do chassi
--  
-## Concluído
-- nada foi concluído
 
-## Ainda em produção
-- desenho tecnico
 - 
-## Problemas enfrentados 
-- problemas na compra online do novo chassi
 
-## decisões da semana
-- comprar o chassi de forma presencial
+## Concluído
 
-## Testes
+- ...
+
+## Não concluído
+
+- ...
+
+## Problemas ou impedimentos
+
+- ...
+
+## Decisões técnicas da semana
+
+- ...
+
+## Testes realizados
+
 | Teste | Resultado |
 |---|---|
 
+## Próximas ações
 
-## ações futuras
-- comprar o novo carro
-- iniciar a mecânica do carro
+- ...
 
-
-# semana 9 - 09/11/2026 a 13/11/2026
-
-## Planejado
-- comprar o novo carro
-- começar a parte mecânica no chassi oficial adaptando ele para incluir a parte eletrônica
-- finalizar desenho do carro
-- 
-## Concluído
-- compra do carro
-- adaptação do chassir
--
-## Ainda em produção
-- desenho técnico do carro
-- 
-## Problemas enfrentados 
-- demora na compra do chassi
-
-## decisões da semana
-- não utilizar os motores comprados
-- utilizar os motores que estão no novo chassir
-
-## Testes
-| Teste | Resultado |
-|verificar os motores do novo chassir|funcionando|
-|vefificar se a corrente esta passando nas conexões| a corrente esta passando |
-|  |  |
-
-## ações futuras
-- testar o carrinho com chassi novo em movimento
-- fazer testes com o volante
-- modificar o codigo para integrar o volante
+---
 
 
-# semana 10 - 16/11/2026 a 20/11/2026
-## Planejado
-
-## Concluído
--
-## Ainda em produção
-- 
-## Problemas enfrentados 
-
-## decisões da semana
-
-
-## Testes
-| Teste | Resultado |
-|x|x|
-
-
-## ações futuras
-- 
