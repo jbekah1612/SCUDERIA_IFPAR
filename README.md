@@ -130,11 +130,11 @@ O desenvolvimento será acompanhado por meio de etapas, permitindo visualizar o 
 
 ### Em desenvolvimento
 
-Descrever as atividades em andamento.
+Sistema de direção na estrutura atual e organização da documentação.
 
 ### Pendências principais
 
-Descrever os principais pontos ainda não resolvidos.
+Integração da câmera na estrutura.
 
 ---
 
