@@ -1,266 +1,271 @@
-## Registro de Progresso — Projeto Integrador
+# 📅 REGISTRO DE PROGRESSO
+### Projeto Integrador — Competição de Carrinhos
 
-**Equipe:** Equipe SCUDERIA IFPAR 
-**Turma:** MECA3M 
-**Professor técnico:** Jefferson Doolan
-
-Este arquivo deve registrar, de forma objetiva, o andamento semanal do projeto. A equipe não deve apagar registros anteriores. Caso o planejamento mude, a alteração deve ser descrita e justificada.
-
----
-
-# Semana 1 — 16/09/2026 a 22/09/2026
-
-## Planejado
-
-- Início do planejamento
-- Organização inicial do repositório
-- Pesquisa inicial
-
-## Concluído
-
-- Início do planejamento
-- Organização inicial do repositório
-- Pesquisa inicial
+<p align="center">
+  <strong>Equipe SCUDERIA IFPAR</strong><br>
+  IFRN — Campus Parnamirim<br>
+  Turma: MECA3M<br>
+  Professor técnico: Jefferson Doolan
+</p>
 
 ---
 
-# Semana 2 — 23/09/2026 a 29/09/2026
+## 📌 Sobre este documento
 
-## Planejado
+Este arquivo tem como finalidade registrar o andamento semanal do desenvolvimento do projeto, documentando as atividades planejadas, tarefas concluídas, dificuldades encontradas, decisões técnicas e próximos passos.
 
-- Testar componentes e executar a montagens simples (elétrica e eletrônica)
-- Testar os primeiros códigos
-- Definir a arquitetura geral
+Os registros são mantidos em ordem cronológica, permitindo acompanhar a evolução do veículo desde o planejamento inicial até sua conclusão.
 
-## Concluído
+> **Importante:** os registros anteriores não devem ser apagados. Caso ocorram mudanças no planejamento, elas devem ser documentadas e justificadas.
 
-- Montagem do kit e teste dos componentes
-- Teste de outros motores
-- Elaboração do primeiro código no simulador (Tinkercad)
-- Teste do código
+---
 
-## Decisões técnicas da semana
+# 🗓️ Histórico de desenvolvimento
 
-- Trabalhar na utilização de um celular como controle do carrinho
+## Semana 1 — 16/09/2026 a 22/09/2026
 
-## Testes realizados
+### 📋 Planejado
+- Início do planejamento.
+- Organização inicial do repositório.
+- Pesquisa inicial.
+
+### ✅ Concluído
+- Início do planejamento.
+- Organização inicial do repositório.
+- Pesquisa inicial.
+
+---
+
+## Semana 2 — 23/09/2026 a 29/09/2026
+
+### 📋 Planejado
+- Testar componentes e executar montagens simples (elétrica e eletrônica).
+- Testar os primeiros códigos.
+- Definir a arquitetura geral.
+
+### ✅ Concluído
+- Montagem do kit e teste dos componentes.
+- Teste de outros motores.
+- Elaboração do primeiro código no simulador Tinkercad.
+- Teste do código desenvolvido.
+
+### ⚙️ Decisões técnicas
+- Estudar a possibilidade de utilizar um celular como controle do carrinho.
+
+### 🧪 Testes realizados
 
 | Teste | Resultado |
-|---|---|
-|Código para avançar, parar e dar ré|Resultado satisfatório e dentro do esperado|
+|:---|:---|
+| Código para avançar, parar e dar ré | Resultado satisfatório e dentro do esperado. |
 
-## Próximas ações
-
-- Cogitando a implementação de outros motores
+### ➡️ Próximas ações
+- Avaliar a possibilidade de implementar outros motores.
 
 ---
 
-# Semana 3 — 30/09/2026 a 06/10/2026
+## Semana 3 — 30/09/2026 a 06/10/2026
 
-## Planejado
+### 📋 Planejado
+- Avançar nos testes da semana anterior.
+- Identificar e solucionar possíveis falhas.
+- Atualizar a documentação.
 
-- Avançar nos testes da semana anterior
-- Identificar e solucionar possíveis falhas
-- Atualizar a documentação
+### ✅ Concluído
+- Soldagem das baterias e integração da alimentação ao circuito.
+- Atualização do código para comunicação via MQTT.
 
-## Concluído
-
-- Soldagem das baterias e incrementação da alimentação no circuito 
-- Atualização do código: comunicação via MQTT
-
-## Testes realizados
+### 🧪 Testes realizados
 
 | Teste | Resultado |
-|---|---|
-| Alimentação do circuito com baterias | Satisfatório. Os motores respondem bem à alimentação|
+|:---|:---|
+| Alimentação do circuito com baterias | Resultado satisfatório. Os motores responderam bem à alimentação. |
 
-## Próximas ações
-
-- Testar a comunicação MQTT
+### ➡️ Próximas ações
+- Testar a comunicação MQTT.
 
 ---
 
-# Semana 4 — 07/10/2026 a 20/10/2026
+## Semana 4 — 07/10/2026 a 20/10/2026
 
-## Planejado
+### 📋 Planejado
+- Finalizar detalhes importantes relacionados ao controle do carrinho.
+- Ajustar o circuito elétrico.
+- Implementar o envio de mensagens JSON.
+- Finalizar o código funcional.
+- Atualizar a documentação.
 
-- Finalização de detalhes importantes em relação ao controle do carrinho (circuito elétrico, envio do json, código funcional e documentação)
+### ✅ Concluído
+- Teste com código de controle remoto por celular utilizando MQTT.
 
-## Concluído
+### ⚙️ Decisões técnicas
+- Ajustar os parâmetros de dirigibilidade, especialmente nas curvas.
+- Alterar o modo de comunicação entre a interface de controle e o ESP32, buscando maior confiabilidade durante a operação.
 
-- Teste com código de controle remoto (celular) via MQTT.
-
-## Decisões técnicas da semana
-
-- Ajustar parâmetros de dirigibilidade (especialmente as curvas)
-- Alterar modo de comunicação entre a interface do controle e o esp32, para garantir maior confiança do condutor
-
-## Testes realizados
+### 🧪 Testes realizados
 
 | Teste | Resultado |
-|---|---|
-| Primeira comunicação MQTT | O carrinho respondeu bem aos comandos contidos no código do microcontrolador. Identificamos que a tensão da bateria estava chegando no USB devido a uma falta de proteção no esp32.|
+|:---|:---|
+| Primeira comunicação MQTT | O carrinho respondeu bem aos comandos enviados pelo código do microcontrolador. Durante os testes, foi identificada a presença de tensão da bateria na conexão USB, devido à ausência de proteção adequada no ESP32. |
 
-## Próximas ações
-
-- Melhorar dirigibilidade 
-
----
-
-## Demonstração preparada para a AP1
-
-Apresentação da arquitetura geral, circuito eletrônico, código e comandos práticos.
-
-## Situação geral na AP1
-
-### Entregas parcialmente concluídas 
-
-• Demonstração (mecânica, eletrônica)
-
-### Justificativas 
-
-• Alguns alunos tiveram dificuldades em relação ao uso do GitHub e, devido a uma falha de comunicação, não atualizaram a documentação.
+### ➡️ Próximas ações
+- Melhorar a dirigibilidade do veículo.
 
 ---
 
-'''
+### 🎓 Demonstração preparada para a AP1
 
-# Semana 5 — 21/10/2026 a 27/10/2026
+Apresentação dos seguintes elementos:
+- Arquitetura geral do projeto.
+- Circuito eletrônico.
+- Código desenvolvido.
+- Demonstração prática dos comandos.
 
-## Planejado
+### 📊 Situação geral na AP1
 
-- Pensar em melhorias relativas à arquitetura mecânica, motores e demais elementos eletrônicos, integração de PCB e preparação do código final.
+**Entregas parcialmente concluídas:**
+- Demonstração dos sistemas mecânico e eletrônico.
 
-## Concluído
+**Justificativas:**
+- Alguns integrantes apresentaram dificuldades relacionadas à utilização do GitHub.
+- Devido a uma falha de comunicação entre os integrantes, a documentação não foi atualizada por todos os responsáveis.
 
-- Uma nova estrutura mecânica foi cedida por um dos componentes do grupo.
-- O código foi atualizado para receber comandos do volante.
+---
 
-## Não concluído
+## Semana 5 — 21/10/2026 a 27/10/2026
 
-- O teste do código não conseguiu ser efetivamente realizado.
+### 📋 Planejado
+- Avaliar melhorias na arquitetura mecânica.
+- Analisar a utilização de outros motores e componentes eletrônicos.
+- Planejar a integração de uma PCB.
+- Preparar o código final.
 
-## Problemas ou impedimentos
+### ✅ Concluído
+- Disponibilização de uma nova estrutura mecânica, cedida por um dos integrantes da equipe.
+- Atualização do código para receber comandos do volante.
 
-- Identificamos que o regulador do microcontrolador foi queimado no último teste (resultado do aumento de tensão provocado pela bateria ligada). Logo, foi impossível introduzir um novo código no esp32
+### ❌ Não concluído
+- Realização dos testes práticos do código atualizado.
 
-## Decisões técnicas da semana
+### ⚠️ Problemas ou impedimentos
+- Foi identificado que o regulador do microcontrolador havia sido danificado durante o último teste, em decorrência de um aumento de tensão provocado pela alimentação da bateria.
+- Com o problema, não foi possível gravar um novo código no ESP32.
 
+### ⚙️ Decisões técnicas
 - A data da avaliação foi alterada para o dia 20/10.
 
-## Demonstração preparada para a AP1
+### 🎓 Demonstração preparada para a AP1
+- Apresentação da arquitetura geral do projeto.
 
-Apresentação da arquitetura geral.
-
-## Próximas ações 
-
-- Transferir o sistema eletrônico para a nova estrutura
-- Testar o código com o volante 
+### ➡️ Próximas ações
+- Transferir o sistema eletrônico para a nova estrutura mecânica.
+- Testar o código utilizando o volante.
 
 ---
 
-# Semana 6 — 28/10/2026 a 10/11/2026
+## Semana 6 — 28/10/2026 a 10/11/2026
 
-## Planejado
+### 📋 Planejado
+- Realizar a montagem e os testes considerando o planejamento atualizado e os novos componentes adquiridos.
+- Realizar a Avaliação 1 da segunda etapa.
 
-- Como planejamento atualizado e outros componentes adquiridos, realizar montagem  e testes.
-- Avaliação 1 da etapa 2
-
-## Justificativas 
-
-- Não foi possível realizar os testes com o volante ou alterar qualquer sistema, pois o carrinho ficou inacessível (preso em um compartilhamento trancado).
-- A Avaliação não foi marcada.
+### ⚠️ Problemas ou impedimentos
+- Não foi possível realizar os testes com o volante nem implementar alterações no sistema, pois o carrinho ficou inacessível, armazenado em um espaço compartilhado que estava trancado.
+- A avaliação não chegou a ser marcada.
 
 ---
 
-# Semana 7 — 11/11/2026 a 17/11/2026
+## Semana 7 — 11/11/2026 a 17/11/2026
 
-## Planejado
+### 📋 Planejado
+- Realizar testes gerais.
+- Atualizar os registros do projeto.
+- Identificar e solucionar possíveis falhas.
 
-- Período de testes, atualização de registros e resolução de possíveis falhas.
+### ✅ Concluído
+- Realização de testes utilizando o volante de controle.
 
-## Concluído
-
-- Teste com o volante 
-
-## Testes realizados
+### 🧪 Testes realizados
 
 | Teste | Resultado |
-|---|---|
-| Averiguar se os comandos enviados pelo volante são executados | O carrinho respondeu bem aos comandos, executando ações simples e curvas|
+|:---|:---|
+| Verificar se os comandos enviados pelo volante são executados | O carrinho respondeu adequadamente aos comandos, realizando movimentos simples e curvas. |
 
-## Próximas ações
-
-- Com o código validado, tranferir os sistemas para o novo chassi
-- Integrar câmera (celular)
+### ➡️ Próximas ações
+- Transferir os sistemas eletrônicos para o novo chassi, considerando que o código foi validado.
+- Integrar uma câmera utilizando um celular.
 
 ---
 
-# Semana 8 — xx/xx/2026 a xx/xx/2026
+## Semana 8 — A definir
 
-## Planejado
+### 📋 Planejado
+- A definir.
 
-- 
+### ✅ Concluído
+- A definir.
 
-## Concluído
+### ❌ Não concluído
+- A definir.
 
-- ...
+### ⚠️ Problemas ou impedimentos
+- A definir.
 
-## Não concluído
+### ⚙️ Decisões técnicas
+- A definir.
 
-- ...
-
-## Problemas ou impedimentos
-
-- ...
-
-## Decisões técnicas da semana
-
-- ...
-
-## Testes realizados
+### 🧪 Testes realizados
 
 | Teste | Resultado |
-|---|---|
-| ... | ... |
+|:---|:---|
+| A definir | A definir |
 
-## Próximas ações
-
-- ...
+### ➡️ Próximas ações
+- A definir.
 
 ---
 
-# Semana 9 — xx/xx/2026 a xx/xx/2026
+## Semana 9 — A definir
 
-## Planejado
+### 📋 Planejado
+- A definir.
 
-- 
+### ✅ Concluído
+- A definir.
 
-## Concluído
+### ❌ Não concluído
+- A definir.
 
-- ...
+### ⚠️ Problemas ou impedimentos
+- A definir.
 
-## Não concluído
+### ⚙️ Decisões técnicas
+- A definir.
 
-- ...
-
-## Problemas ou impedimentos
-
-- ...
-
-## Decisões técnicas da semana
-
-- ...
-
-## Testes realizados
+### 🧪 Testes realizados
 
 | Teste | Resultado |
-|---|---|
+|:---|:---|
+| A definir | A definir |
 
-## Próximas ações
-
-- ...
+### ➡️ Próximas ações
+- A definir.
 
 ---
 
+# 📈 Considerações gerais
 
+O desenvolvimento da SCUDERIA IFPAR passou por diferentes etapas, desde a organização inicial e os primeiros testes de componentes até a implementação da comunicação MQTT e a validação dos comandos enviados pelo volante.
+
+Durante esse processo, foram identificados desafios relacionados à alimentação elétrica, à disponibilidade dos componentes e à integração dos sistemas.
+
+Apesar dos impedimentos, a equipe conseguiu avançar na estruturação do projeto e validar funcionalidades importantes para o funcionamento do veículo.
+
+Os próximos registros deverão acompanhar a integração dos sistemas no novo chassi, a implementação da câmera e os testes gerais de funcionamento.
+
+---
+
+<p align="center">
+  <strong>SCUDERIA IFPAR</strong><br>
+  IFRN — Campus Parnamirim<br>
+  <em>Projeto Integrador • MECA3M</em>
+</p>
