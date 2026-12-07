@@ -29,7 +29,6 @@ Os registros são mantidos em ordem cronológica, permitindo acompanhar a evolu�
 - Pesquisa inicial.
 
 ### ✅ Concluído
-- Início do planejamento.
 - Organização inicial do repositório.
 - Pesquisa inicial.
 
