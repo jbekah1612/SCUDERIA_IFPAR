@@ -142,7 +142,7 @@ Descrever os principais pontos ainda não resolvidos.
 
 O acompanhamento das atividades será realizado semanalmente, registrando as tarefas planejadas, executadas e pendentes.
 
-[`PROGRESSO.md`](PROGRESSO)
+[`PROGRESSO.md`](PROGRESSO,md)
 
 ---
 
