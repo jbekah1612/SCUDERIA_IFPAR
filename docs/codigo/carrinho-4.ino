@@ -6,9 +6,9 @@
 // CONFIGURACAO WI-FI E MQTT
 
 const char* ssid = "LITEC";
-const char* password = "liteclitec";
+const char* password = "";
 
-const char* mqtt_server = "192.168.168.102";
+const char* mqtt_server = "192.168.168.XXX";
 const int mqtt_porta = 1883;
 
 const char* topico_sub = "dados_volante";
