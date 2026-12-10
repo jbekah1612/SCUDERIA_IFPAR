@@ -1,12 +1,12 @@
-#include <Wifi.h>
-#include <pubSubClient>
+#include <WiFi.h>
+#include <PubSubClient>
 
 const char* ssid = "";
 const char* password = "";
 
-const char* mqqtServer = "broker.mqx.io";
+const char* mqqtServer = "broker.emqx.io";
 const int mqttPort = 1883;
-const char* = mqttTopic = "carrinho/comando";
+const char* mqttTopic = "carrinho/comando";
 
 WiFiClient espClient;
 PubSubClient client(espClient);
@@ -59,7 +59,7 @@ client.loop();
 
 void conectarWiFi() {
 
-Serial.printl();
+Serial.println();
 Serial.print("Conectando ao WiFi: ");
 Serial.println(ssid);
 
@@ -81,7 +81,7 @@ void conectarMQTT() {
 while (!client.connected()) {
 Serial.println("Conectando ao MQTT...");
 
-Sting clientID ="ESP32CARRINHO";
+String clientID ="ESP32CARRINHO";
 clientID += String(random(0xffff), HEX);
 
 if(client.connect(clientID.c_)
