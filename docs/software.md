@@ -32,6 +32,6 @@ O código principal do projeto está disponível em:
 | Versão | Descrição |
 |--------|-------------|
 | [carrinho-1.ino](./codigo/carrinho-1.ino) | O código foi elaborado com o objetivo de testar a comunicação ESP32-> Driver-> Motores e faz com que as rodas girem para frente durante 3 segundos, parem (3 seg) e girem para o sentido oposto (3 seg). |
-| [carrinho-2.ino](./codigo/carrinho-2.ino) | Comunicação via Monitor Serial |
-| [carrinho-3.ino](./codigo/carrinho-3.ino) | Teste da comunicação MQTT por controle provisório (celular) |
-| [carrinho-4.ino](./codigo/carrinho-4.ino) | Comunicação volante-esp32 | 
+| [carrinho-2.ino](./codigo/carrinho-2.ino) | Comunicação via Monitor Serial: o usuário digita os comandos em formato JSON, que é interpretado para que o carrinho execute comandos básicos (frente, direita, esquerda, ré e parar). |
+| [carrinho-3.ino](./codigo/carrinho-3.ino) | Teste da comunicação MQTT por controle provisório (smartphone). Foi utilizado o aplicativo IoT MQTT Panel para criar a interface de controle. |
+| [carrinho-4.ino](./codigo/carrinho-4.ino) | Comunicação Volante -> Esp32: o código utiliza direção diferencial para garantir as curvas do carrinho. | 
