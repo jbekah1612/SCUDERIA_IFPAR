@@ -54,7 +54,7 @@ Os registros são mantidos em ordem cronológica, permitindo acompanhar a evolu�
 
 | Teste | Resultado |
 |:---|:---|
-| Código para avançar, parar e dar ré | Resultado satisfatório e dentro do esperado. |
+| Código para avançar, parar e dar ré. | Resultado satisfatório e dentro do esperado. |
 
 ### ➡️ Próximas ações
 - Avaliar a possibilidade de implementar outros motores.
@@ -76,7 +76,7 @@ Os registros são mantidos em ordem cronológica, permitindo acompanhar a evolu�
 
 | Teste | Resultado |
 |:---|:---|
-| Alimentação do circuito com baterias | Resultado satisfatório. Os motores responderam bem à alimentação. |
+| Alimentação do circuito com baterias. | Resultado satisfatório. Os motores responderam bem à alimentação. |
 
 ### ➡️ Próximas ações
 - Testar a comunicação MQTT.
@@ -103,7 +103,7 @@ Os registros são mantidos em ordem cronológica, permitindo acompanhar a evolu�
 
 | Teste | Resultado |
 |:---|:---|
-| Primeira comunicação MQTT | O carrinho respondeu bem aos comandos enviados pelo código do microcontrolador. Durante os testes, foi identificada a presença de tensão da bateria na conexão USB, devido à ausência de proteção adequada no ESP32. |
+| Primeira comunicação MQTT. | O carrinho respondeu bem aos comandos enviados pelo código do microcontrolador. Durante os testes, foi identificada a presença de tensão da bateria na conexão USB, devido à ausência de proteção adequada no ESP32. |
 
 ### ➡️ Próximas ações
 - Melhorar a dirigibilidade do veículo.
@@ -186,7 +186,7 @@ Apresentação dos seguintes elementos:
 
 | Teste | Resultado |
 |:---|:---|
-| Verificar se os comandos enviados pelo volante são executados | O carrinho respondeu adequadamente aos comandos, realizando movimentos simples e curvas. |
+| Verificar se os comandos enviados pelo volante são executados. | O carrinho respondeu adequadamente aos comandos, realizando movimentos simples e curvas. |
 
 ### ➡️ Próximas ações
 - Transferir os sistemas eletrônicos para o novo chassi, considerando que o código foi validado.
@@ -194,59 +194,77 @@ Apresentação dos seguintes elementos:
 
 ---
 
-## Semana 8 — A definir
+## Semana 8 — 18/11/2026 a 24/11/2026
 
 ### 📋 Planejado
-- A definir.
+- Período de testes, atualização de registros e resolução de possíveis falhas.
 
 ### ✅ Concluído
-- A definir.
-
-### ❌ Não concluído
-- A definir.
-
-### ⚠️ Problemas ou impedimentos
-- A definir.
-
-### ⚙️ Decisões técnicas
-- A definir.
-
-### 🧪 Testes realizados
-
-| Teste | Resultado |
-|:---|:---|
-| A definir | A definir |
+- Compra da nova estrutura.
 
 ### ➡️ Próximas ações
-- A definir.
+- Estudar adaptações para a nova estrutura do carrinho.
 
 ---
 
-## Semana 9 — A definir
+## Semana 9 — 25/11/2026 a 1/12/2026
 
 ### 📋 Planejado
-- A definir.
+- Período de testes, atualização de registros e resolução de possíveis falhas.
 
 ### ✅ Concluído
-- A definir.
-
-### ❌ Não concluído
-- A definir.
+- Conseguimos um novo esp-32.
 
 ### ⚠️ Problemas ou impedimentos
-- A definir.
-
-### ⚙️ Decisões técnicas
-- A definir.
+- Identificamos que o microcontrolador estava com defeito.
 
 ### 🧪 Testes realizados
 
 | Teste | Resultado |
 |:---|:---|
-| A definir | A definir |
+| Comunicação a fim de validar a parte eletrônica e mecânica. | Não foi possível validar, pois o esp-32 estava com defeito. |
 
 ### ➡️ Próximas ações
-- A definir.
+- Testar códigos na estrutura.
+
+---
+
+## Semana 10 — 2/12/2026 a 8/12/2026
+
+### 📋 Planejado
+- Validação do veículo.
+
+### ✅ Concluído
+- O código foi adaptado com alterações relativas a nova estrutura.
+
+### ➡️ Próximas ações
+- Testar o novo código.
+
+---
+
+## Semana 11 — 9/12/2026 a 15/12/2026
+
+### 📋 Planejado
+- Treino oficial e homologação.
+
+### ✅ Concluído
+- Testes finais.
+
+### ⚠️ Problemas ou impedimentos
+- Ponte H apitando e desarmando o sistema.
+
+### ⚙️ Decisões técnicas
+- Trocar ponte H.
+
+### 🧪 Testes realizados
+
+| Teste | Resultado |
+|:---|:---|
+| Teste com o código mais recente. | Correções: suavidade e direção do volante. Ponte H apitando. |
+
+### ➡️ Próximas ações
+- Trocar ponte H.
+- Definir estrutura da câmera.
 
 ---
 
