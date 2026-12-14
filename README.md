@@ -117,7 +117,7 @@ O desenvolvimento será acompanhado por meio de etapas, permitindo visualizar o 
 ### Checklist de desenvolvimento
 
 - [X] Definição da arquitetura geral
-- [ ] Projeto mecânico inicial
+- [X] Projeto mecânico inicial
 - [ ] Diagrama elétrico inicial
 - [X] Comunicação com o sistema da organização
 - [X] Controle dos motores em bancada
@@ -125,7 +125,7 @@ O desenvolvimento será acompanhado por meio de etapas, permitindo visualizar o 
 - [X] Integração eletroeletrônica
 - [X] Teste do veículo em movimento
 - [ ] Integração da câmera
-- [ ] Testes gerais e ajustes finais
+- [X] Testes gerais e ajustes finais
 
 
 ### Em desenvolvimento
