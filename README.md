@@ -246,6 +246,8 @@ Os testes serão realizados durante todo o desenvolvimento, verificando o funcio
 | 16/11/2026 | Últimos testes no volante com o código atualizado | Positivo | Montagem do circuito na nova estrutura | 
 | 16/11/2026 | Atualização na estrura juntamente com novos testes de funcionamento | Positivo | Novos testes |
 | 01/12/2026 | Testes de comunicação com a nova estrutura | Positivo | Atualização no código do volante | 
+| 10/12/2026 | Testes de comunicação com o volante | Positivo | Teste com volante | 
+| 11/12/2026 | Testes com o volante na nova estrutura | Positivo | Modificação no código | 
 
 
 
