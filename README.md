@@ -56,9 +56,8 @@ A proposta é integrar os componentes de controle, alimentação e acionamento e
 | Direção | Controle diferencial dos motores |
 | Controlador principal | ESP32 |
 | Driver de motores | L298N |
-| Câmera embarcada | A definir |
-| Alimentação | A definir conforme integração final |
-| Automação | Em desenvolvimento |
+| Câmera embarcada | Câmera do smartphone Infinix Hot 60 Pro+  |
+| Alimentação | Baterias 18650 |
 
 
 ---
