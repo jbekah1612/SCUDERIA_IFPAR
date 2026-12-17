@@ -248,6 +248,11 @@ Os testes serão realizados durante todo o desenvolvimento, verificando o funcio
 | 01/12/2026 | Testes de comunicação com a nova estrutura | Positivo | Atualização no código do volante | 
 | 10/12/2026 | Testes de comunicação com o volante | Positivo | Teste com volante | 
 | 11/12/2026 | Testes com o volante na nova estrutura | Positivo | Modificação no código | 
+| 14/12/2026 | Primeiros testes com a câmera e volante ao mesmo tempo | Positivo | Testes gerais | 
+| 15/12/2026 | Testes gerais do funcionamnto do carrinho | Positivo | Ultimos testes  | 
+| 17/12/2026 | Ultimos testes antes da corrida | Positivo | Corrida | 
+
+
 
 
 
