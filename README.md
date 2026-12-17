@@ -226,16 +226,16 @@ Os testes serão realizados durante todo o desenvolvimento, verificando o funcio
 | Data | Teste realizado | Resultado | Próxima etapa |
 |:---:|:---|:---|:---|
 | 22/09/2026 | Teste dos componentes eletrônicos e dos motores | Positivo | Montagem do circuito |
-| 23/09/2026 | Montagem do carrinho e do circuito | Positivo | Testes com o código |
-| 25/09/2026 | Realização dos primeiros testes com o codigos| Positivo | Integração da alimentação |
-| 01/10/2026 | Soldagem das baterias e integração da alimentação no circuito | Positivo | Testes de funcionamento |
+| 23/09/2026 | Montagem do carrinho e do circuito | Positivo | Integracão da aimentação |
+| 24/09/2026 | Soldagem das baterias e integração da alimentação no circuito | Positivo | Testes com o código |
+| 25/09/2026 | Realização dos primeiros testes com o codigos| Positivo | Testes de funcionamento |
 | 05/10/2026 | Revisão geral e testes com alguns códigos | Positivo | Testes via Wi-Fi |
 | 07/10/2026 | Testes com o código de controle remoto via Wi-Fi | Positivo | Novos testes com alteração no código |
 | 16/10/2026 | Realização de novos testes com alterações no código | Positivo | Teste com o volante |
 | 27/10/2026 | Primeiro teste com o código para o volante | Positivo | Atualização no código do volante |
 | 12/11/2026 | Novos testes com o código do volante atualizado | Positivo | Últimas atualizações no código |
 | 16/11/2026 | Últimos testes no volante com o código atualizado | Positivo | Montagem do circuito na nova estrutura | 
-| 16/11/2026 | Atualização na estrura juntamente com novos testes de funcionamento | Positivo | Novos testes |
+| 15/11/2026 | Atualização na estrura juntamente com novos testes de funcionamento | Positivo | Novos testes |
 | 01/12/2026 | Testes de comunicação com a nova estrutura | Positivo | Atualização no código do volante | 
 | 10/12/2026 | Testes de comunicação com o volante | Positivo | Teste com volante | 
 | 11/12/2026 | Testes com o volante na nova estrutura | Positivo | Modificação no código | 
