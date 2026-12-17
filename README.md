@@ -178,7 +178,7 @@ Relação dos principais componentes utilizados na construção do veículo.
 | Motor DC | 2 | Kit da organização | Disponível |
 | Driver L298N | 1 | Kit da organização | Disponível |
 | Baterias | 2 | Kit da organização | Disponível |
-| Câmera | 1 | A definir | Pendente |
+| Câmera | 1 | Smartphone Infinix Hot 60 Pro+ | Pendente |
 
 ---
 
