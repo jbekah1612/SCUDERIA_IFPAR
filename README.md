@@ -161,7 +161,7 @@ SCUDERIA-IFPAR/
 |:---|:---|
 | Arquitetura geral | [`docs/arquitetura`](docs/arquitetura) |
 | Projeto mecânico | [`https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Projeto%20Mec%C3%A2nico.pdf`](https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Projeto%20Mec%C3%A2nico.pdf) |
-| Diagrama elétrico | [`docs/eletronica`](docs/eletronica) |
+| Diagrama elétrico | [`https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Diagrama%20El%C3%A9trico.pdf`](https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Diagrama%20El%C3%A9trico.pdf) |
 | Documentação do software | [`docs/software`](docs/software) |
 | Lista de materiais | [`https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Lista%20de%20Materiais.pdf`](https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Lista%20de%20Materiais.pdf) |
 | Registros de testes | [`https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/testes.docx`](https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/testes.docx) |
