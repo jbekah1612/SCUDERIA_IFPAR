@@ -164,7 +164,7 @@ SCUDERIA-IFPAR/
 | Diagrama elétrico | [`docs/eletronica`](docs/eletronica) |
 | Documentação do software | [`docs/software`](docs/software) |
 | Lista de materiais | [`https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Lista%20de%20Materiais.pdf`](https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Lista%20de%20Materiais.pdf) |
-| Registros de testes | [`docs/testes`](docs/testes) |
+| Registros de testes | [`https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/testes.docx`](https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/testes.docx) |
 
 ---
 
@@ -250,7 +250,7 @@ Os testes serão realizados durante todo o desenvolvimento, verificando o funcio
 
 
 
-Os registros detalhados deverão ser armazenados em [`docs/testes`](docs/testes).
+Os registros detalhados deverão ser armazenados em [`https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/testes.docx`](https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/testes.docx).
 
 ---
 
