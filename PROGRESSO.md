@@ -273,6 +273,7 @@ Apresentação dos seguintes elementos:
 ### ✅ Concluído
 - Ponte H foi trocada
 - Testes de calibração
+- Suporte para a câmera(celular) implantado no carro
 
 ### 🧪 Testes realizados
 
