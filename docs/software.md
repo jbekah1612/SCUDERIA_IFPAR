@@ -36,3 +36,4 @@ O código principal do projeto está disponível em:
 | [carrinho-3.ino](./codigo/carrinho-3.ino) | Teste da comunicação MQTT por controle provisório (smartphone). Foi utilizado o aplicativo IoT MQTT Panel para criar a interface de controle. |
 | [carrinho-4.ino](./codigo/carrinho-4.ino) | Comunicação Volante -> Esp32: o código utiliza direção diferencial para garantir as curvas do carrinho. | 
 | [carrinho-5.ino](./codigo/carrinho-5.ino) | Comunicação Volante -> Esp32: o código utiliza o sistema de direção do próprio carrinho. |
+| [carrinho-6.ino](./codigo/carrinho-6.ino) | Melhorias: alterações na identificação dos pinos dos motores, inclusão de um ajuste de sensibilidade do volante, implementação da inversão individual do sentido de rotação dos motores e aumento do tempo de timeout de segurança de 1 para 7 segundos. |
