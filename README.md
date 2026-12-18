@@ -44,7 +44,7 @@ O veículo deverá integrar os sistemas mecânicos, eletrônicos e computacionai
 
 ## 💡 2. Conceito da solução
 
-A equipe está desenvolvendo uma plataforma robótica móvel com tração diferencial, utilizando dois motores de corrente contínua para realizar a movimentação do veículo.
+A equipe está desenvolvendo uma plataforma robótica móvel utilizando dois motores de corrente contínua para realizar a movimentação do veículo.
 
 A proposta é integrar os componentes de controle, alimentação e acionamento em uma arquitetura compacta, permitindo o controle dos movimentos por meio da comunicação com o sistema da organização.
 
@@ -52,8 +52,8 @@ A proposta é integrar os componentes de controle, alimentação e acionamento e
 
 | Subsistema | Solução |
 |:---|:---|
-| Tração | Diferencial com dois motores DC |
-| Direção | Controle diferencial dos motores |
+| Tração | um motor DC |
+| Direção | um motor DC movimentando um eixo mecânico |
 | Controlador principal | ESP32 |
 | Driver de motores | L298N |
 | Câmera embarcada | Câmera do smartphone Infinix Hot 60 Pro+  |
@@ -162,7 +162,7 @@ SCUDERIA-IFPAR/
 | Arquitetura geral | [`docs/arquitetura`](docs/arquitetura) |
 | Projeto mecânico | [`https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Projeto%20Mec%C3%A2nico.pdf`](https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Projeto%20Mec%C3%A2nico.pdf) |
 | Diagrama elétrico | [`https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Diagrama%20El%C3%A9trico.pdf`](https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Diagrama%20El%C3%A9trico.pdf) |
-| Documentação do software | [`docs/software`](docs/software) |
+| Documentação do software | [`docs/software.md`](docs/software.md) |
 | Lista de materiais | [`https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Lista%20de%20Materiais.pdf`](https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/Lista%20de%20Materiais.pdf) |
 | Registros de testes | [`https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/testes.docx`](https://github.com/jbekah1612/SCUDERIA_IFPAR/blob/main/docs/testes.docx) |
 
@@ -187,23 +187,13 @@ Relação dos principais componentes utilizados na construção do veículo.
 
 A comunicação entre o sistema de controle da organização e o veículo será realizada por meio de protocolos específicos.
 
-### Recebimento de comandos
-
-| Parâmetro | Configuração |
-|:---|:---|
-| Protocolo | UDP Unicast |
-| Porta | `5000` |
-| Formato | JSON em UTF-8 |
-| Frequência nominal | 60 Hz |
-
 **Exemplo de mensagem recebida:**
 
 ```json
 {
-  "sequencia": 123,
-  "volante": 0,
-  "aceleracao": 0,
-  "habilitado": true
+  car_id: 10,
+  volante: 0,
+  acelerador: 0,
 }
 ```
 
@@ -213,7 +203,7 @@ A comunicação entre o sistema de controle da organização e o veículo será 
 |:---|:---|
 | Protocolo | MQTT 3.1.1 sobre TCP |
 | Porta | `1883` |
-| Tópico previsto | `carrinhos/<equipe>/telemetria` |
+| Tópico previsto | `dados_volante` |
 
 Os dados definitivos da telemetria serão estabelecidos em conjunto com os professores e a organização da competição.
 
