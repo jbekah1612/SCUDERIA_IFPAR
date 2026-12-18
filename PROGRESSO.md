@@ -268,6 +268,19 @@ Apresentação dos seguintes elementos:
 
 ---
 
+## Ajustes finais - 16/12/2026
+
+### ✅ Concluído
+- Ponte H foi trocada
+- Testes de calibração
+
+### 🧪 Testes realizados
+
+| Teste | Resultado |
+|:---|:---|
+| Teste com a nova ponte H | Resultado satisfatório, pois parou de desarmar o sistema |
+| Testes de calibração | A sensibilidade do volante precisou ser alterada outras vezes |
+
 # 📈 Considerações gerais
 
 O desenvolvimento da SCUDERIA IFPAR passou por diferentes etapas, desde a organização inicial e os primeiros testes de componentes até a implementação da comunicação MQTT e a validação dos comandos enviados pelo volante.
